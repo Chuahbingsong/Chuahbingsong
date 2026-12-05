@@ -11,15 +11,7 @@ I'm **Chuah**, a Data Science graduate from TAR UMT and a software engineer who 
 - **[MyStore Hub](https://github.com/Chuahbingsong/MyStoreHub)**: multi-platform e-commerce management system that syncs Shopee, Lazada and TikTok Shop orders (React, Supabase, Vercel)
 - **[Gold Eye System](https://github.com/Chuahbingsong/GoldEye-Flutter-App)**: AI-powered Flutter app that grades fish quality from images
 
-### 📊 GitHub Statistics
 
-<p>
-  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="180" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="180" />
-</p>
-<p>
-  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" height="180" />
-</p>
 
 ### 🛠️ Development Tools
 
