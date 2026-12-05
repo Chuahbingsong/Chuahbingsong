@@ -8,7 +8,7 @@ I'm **Chuah**, a Data Science graduate from TAR UMT and a software engineer who 
 ### 🚀 Featured Projects
 
 - **ぴたっとロジック (Pitatto Logic)**: cross-platform Sudoku app for a Japanese client, launching on the Google Play Store and Apple App Store (JavaScript, Capacitor, Supabase)
-- **MyStore Hub**: multi-platform e-commerce management system that syncs Shopee, Lazada and TikTok Shop orders (React, Supabase, Vercel)
+- **[MyStore Hub](https://github.com/Chuahbingsong/MyStoreHub)**: multi-platform e-commerce management system that syncs Shopee, Lazada and TikTok Shop orders (React, Supabase, Vercel)
 - **[Gold Eye System](https://github.com/Chuahbingsong/GoldEye-Flutter-App)**: AI-powered Flutter app that grades fish quality from images
 
 ### 📊 GitHub Statistics
