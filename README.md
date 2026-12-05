@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm **Bing Song**, a Data Science graduate from TAR UMT and a software engineer who loves building real products. I enjoy full stack web development, mobile apps and working with data, and I'm always exploring new languages, frameworks and side projects.
+I'm **Chuah**, a Data Science graduate from TAR UMT and a software engineer who loves building real products. I enjoy full stack web development, mobile apps and working with data, and I'm always exploring new languages, frameworks and side projects.
 
 <a href="mailto:chuahbingsong@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" /></a>
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
