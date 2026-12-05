@@ -14,8 +14,11 @@ I'm **Chuah**, a Data Science graduate from TAR UMT and a software engineer who 
 ### 📊 GitHub Statistics
 
 <p>
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="180" />
+  <img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" height="180" />
   <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="180" />
+</p>
+<p>
+  <img src="./profile-summary-card-output/github_dark/4-productive-time.svg" height="180" />
 </p>
 
 ### 🛠️ Development Tools
