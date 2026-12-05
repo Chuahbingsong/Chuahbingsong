@@ -14,8 +14,8 @@ I'm **Chuah**, a Data Science graduate from TAR UMT and a software engineer who 
 ### 📊 GitHub Statistics
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Chuahbingsong&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Chuahbingsong&layout=compact&theme=github_dark&langs_count=8" />
+  <img src="./profile-summary-card-output/github_dark/3-stats.svg" height="180" />
+  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" height="180" />
 </p>
 
 ### 🛠️ Development Tools
